@@ -5,13 +5,13 @@ A React-based frontend application for analyzing optimal burger joint locations 
 ## 📸 Screenshots
 
 ### Leaflet Map with Multiple Styles
-![Leaflet Map](FrontendDocumentation/Screenshots/Leaflet_mapbase.png)
+![Leaflet Map](FrontendDocumentation/Screenshots/Leaflet_mapbase.jpg)
 *Leaflet map provider showing layer control with 6 different base map options including OpenStreetMap, Satellite, Dark Mode, and Topographic views*
 
 ---
 
 ### Auto-Zoom Feature - Leaflet
-![Leaflet Zoomed](FrontendDocumentation/Screenshots/Leaflet_zoomed.png)
+![Leaflet Zoomed](FrontendDocumentation/Screenshots/Leaflet_zoomed.jpg)
 *Click any road from the results list to automatically zoom to its location. Road is highlighted with increased visibility while others fade. Leaflet implementation with smooth animation.*
 
 ---
